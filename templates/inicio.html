@@ -1,0 +1,59 @@
+<h1>FORMULARIO DE INICIO SESIÓN</h1>
+<form>
+  <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">Correo Electrónico</label>
+    <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+    
+  </div>
+  <div class="mb-3">
+    <label for="exampleInputPassword1" class="form-label">Password</label>
+    <input type="password" class="form-control" id="exampleInputPassword1">
+  </div>
+  <div class="mb-3 form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">Acepta los términos</label>
+  </div>
+  <button type="submit" class="btn btn-primary">Ingresar</button>
+</form>
+<style>
+h1{
+        text-align: center;
+        font-size: 34px;
+}
+form {
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.1);
+}
+
+form label {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+form input.form-control {
+  border-radius: 6px;
+  padding: 10px;
+  border: 1px solid #ced4da;
+  transition: border-color 0.3s ease;
+}
+
+form input.form-control:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 4px rgba(13,110,253,0.4);
+}
+
+.form-check-label {
+  margin-left: 4px;
+}
+
+button.btn-primary {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 6px;
+}
+</style>
